@@ -1,0 +1,15 @@
+# Core Framework
+langgraph
+langchain-groq
+langchain-community
+
+# Tools & APIs
+langchain-tavily
+wikipedia
+pyowm
+
+# Frontend & Utilities
+streamlit
+python-dotenv
+pydantic
+fpdf2
